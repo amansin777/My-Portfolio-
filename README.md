@@ -3,7 +3,7 @@
 A modern and responsive portfolio website built with **HTML**, **Tailwind CSS**, and **JavaScript** to showcase my work, skills, and contact information as a frontend web developer.
 
 🔗 **Live Demo:** (https://amansin777.github.io/My-Portfolio-/)
-📄 **Resume Included:** Yes (`Frontend Developer.pdf`)
+📄 **Resume Included:** Yes (`./Frontend%20Developer.pdf`)
 
 ---
 
@@ -16,10 +16,6 @@ A modern and responsive portfolio website built with **HTML**, **Tailwind CSS**,
 - Contact options via email and phone
 - Clean UI with Tailwind CSS
 - Optimized for accessibility and performance
-
----
-
-## 📁 Folder Structure
 
 ---
 
