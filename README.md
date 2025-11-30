@@ -1,48 +1,49 @@
-# 🌐 Aman Singh — Portfolio Website
 
-A modern and responsive portfolio website built with **HTML**, **Tailwind CSS**, and **JavaScript** to showcase my work, skills, and contact information as a frontend web developer.
+# Aman — Web Developer (FrontEnd Stack)
 
-🔗 **Live Demo:** (https://amansin777.github.io/My-Portfolio-/)
-📄 **Resume Included:** Yes (`./Frontend%20Developer.pdf`)
+A modern, responsive portfolio website built with HTML, Tailwind CSS, and JavaScript.  
+Designed to highlight professional projects, technical capabilities, and a clear hiring/contact path.
 
----
+🔗 **Live Site:** (https://amansin777.github.io/aman-dev-portfolio/)
 
-## 🚀 Features
+## Overview
+This portfolio is focused on clarity, speed, and usability.  
+Clean layout, minimal UI, and Tailwind-powered styling ensure a polished experience across all devices.
 
-- Fully responsive layout
-- Smooth scrolling navigation
-- Project cards with live demo and GitHub code links
-- View and download résumé options
-- Contact options via email and phone
-- Clean UI with Tailwind CSS
-- Optimized for accessibility and performance
+## Features
+- Mobile-first, fully responsive design
+- Tailwind CSS for a modern, clean UI
+- Smooth navigation with section-based layout (Hero, About, Projects, Contact)
+- 2–3 project showcases with live demos and source code links
+- Professional headline, short bio, and hire/contact call-to-action
+- Optimized for recruiters: quick scan, clear value, no clutter
 
----
+## Projects Included
+### **1. Tic-Tac-Toe UI**
+Interactive and fully responsive Tic-Tac-Toe game with winner detection, draw handling, and a reset button.  
+**Tech:** HTML, CSS, JavaScript  
+**Live Demo:** link  
+**Source:** link
 
-## 🛠 Built With
+### **2. QR Code Generator**
+Simple and fast QR code generator with instant render and image download support.  
+**Tech:** HTML, CSS, JavaScript  
+**Live Demo:** link  
+**Source:** link
 
-- **HTML5**
-- **Tailwind CSS** (CDN version)
-- **Vanilla JavaScript**
-- **Google Fonts (Inter)**
+### **3. Card Flip UI (optional third)**
+3D Mastercard-style credit card flip animation using HTML, CSS, and JS.  
+**Tech:** HTML, CSS, JavaScript  
+**Live Demo:** link  
+**Source:** link
 
----
+## Tech Stack
+- **HTML5** — semantic and structured  
+- **Tailwind CSS** — utility-first, modern styling  
+- **JavaScript** — interactivity, navigation, and component behavior  
+- **GitHub Pages** — fast and free deployment  
 
-## 📬 Contact
-
-Feel free to reach out:
-
-- Email: [amansingh784478@gmail.com](mailto:amansingh784478@gmail.com)
-- GitHub: [@amansin777](https://github.com/amansin777)
-- LinkedIn: [Aman Singh](https://www.linkedin.com/in/amansingh784478)
-
----
-
-## 📜 License
-
-This project is open-source and available under the [MIT License](LICENSE).
-
----
-
-### ⭐ Don’t forget to give the repo a star if you like it!
+## Usage
+Clone the repo and open `index.html` in any browser.  
+No build tools required unless you enable Tailwind’s build pipeline.
 
